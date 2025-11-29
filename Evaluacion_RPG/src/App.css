@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #0f0e0b;
+  color: #c9b896;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  width: 100%;
+}
+
+.container {
+  max-width: 400px;
+  width: 100%;
+  padding: 2rem;
+  background-color: #1a1815;
+  border: 2px solid #c9b896;
+  box-shadow: 0 0 20px rgba(201, 184, 150, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #c9b896;
+  padding-bottom: 1rem;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px rgba(201, 184, 150, 0.5);
+}
+
+.player-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.id {
+  font-family: 'Courier New', monospace;
+}
+
+.counter-section {
+  text-align: center;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: rgba(201, 184, 150, 0.05);
+  border: 1px solid rgba(201, 184, 150, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 200px;
+  min-height: 200px;
+}
+
+.morality-counter {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  font-family: 'Georgia', serif;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-align: center;
+}
+
+.morality-counter.good {
+  color: #a8d5ba;
+  text-shadow: 0 0 10px rgba(168, 213, 186, 0.5);
+}
+
+.morality-counter.evil {
+  color: #d4a574;
+  text-shadow: 0 0 10px rgba(212, 165, 116, 0.5);
+}
+
+.morality-counter.neutral {
+  color: #c9b896;
+  text-shadow: 0 0 10px rgba(201, 184, 150, 0.3);
+}
+
+.alignment {
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  opacity: 0.9;
+  margin-top: 0.5rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  flex: 1;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-family: 'Georgia', serif;
+  border: 2px solid #c9b896;
+  background-color: transparent;
+  color: #c9b896;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: rgba(201, 184, 150, 0.1);
+  box-shadow: 0 0 10px rgba(201, 184, 150, 0.3);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.btn-evil {
+  border-color: #d4a574;
+  color: #d4a574;
+}
+
+.btn-evil:hover:not(:disabled) {
+  box-shadow: 0 0 10px rgba(212, 165, 116, 0.3);
+}
+
+.btn-good {
+  border-color: #a8d5ba;
+  color: #a8d5ba;
+}
+
+.btn-good:hover:not(:disabled) {
+  box-shadow: 0 0 10px rgba(168, 213, 186, 0.3);
+}
+
+.limits {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.6;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(201, 184, 150, 0.2);
+}
